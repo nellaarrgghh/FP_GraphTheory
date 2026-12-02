@@ -1,0 +1,20 @@
+id,name,type,subtype,lat,lon,build_cost
+N1,Taman Bungkul,green_hub,leisure=park,-7.291392,112.739849,0.0
+N2,Taman Korea,green_hub,leisure=park,-7.283264,112.736048,0.0
+N3,Taman Ngagel,green_hub,leisure=park,-7.293996,112.742345,0.0
+N4,Park 4,green_hub,leisure=park,-7.290879,112.737292,0.0
+N5,Park 5,green_hub,leisure=park,-7.287426,112.73848,0.0
+N6,Park 6,green_hub,leisure=park,-7.291043,112.742841,0.0
+N7,Marvell City Mall,indoor_hub,shop=mall,-7.288923,112.74581,0.0
+N8,Perpustakaan Bank Indonesia,indoor_hub,amenity=library,-7.29431,112.738748,0.0
+N9,Bung Tomo,indoor_hub,highway=bus_stop,-7.290783,112.746923,0.0
+N10,Ciliwung A,indoor_hub,highway=bus_stop,-7.293178,112.735823,0.0
+N11,Darmo,indoor_hub,highway=bus_stop,-7.289127,112.739273,0.0
+N12,Darmokali 1B,indoor_hub,highway=bus_stop,-7.296214,112.740667,0.0
+N13,Darmokali 2A,indoor_hub,highway=bus_stop,-7.294432,112.740827,0.0
+N14,Dinoyo A,indoor_hub,highway=bus_stop,-7.287681,112.744326,0.0
+N15,Gozco,indoor_hub,highway=bus_stop,-7.283821,112.73994,0.0
+N16,Kantor Pajak Dinoyo A,indoor_hub,highway=bus_stop,-7.285427,112.745565,0.0
+C1,Candidate Pocket Park 1,candidate_park,candidate_very_hot,-7.292398,112.737033,120.0
+C2,Candidate Pocket Park 2,candidate_park,candidate_very_hot,-7.286105,112.74343,120.0
+C3,Candidate Pocket Park 3,candidate_park,candidate_very_hot,-7.292367,112.74429,120.0

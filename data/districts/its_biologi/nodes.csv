@@ -1,0 +1,19 @@
+id,name,type,subtype,lat,lon,build_cost
+N1,Pakuwon City,green_hub,leisure=park,-7.276978,112.803208,0.0
+N2,Parkiran Pertamina,green_hub,leisure=park,-7.284212,112.79172,0.0
+N3,Red Square,green_hub,leisure=park,-7.276605,112.79388,0.0
+N4,Taman Alumni ITS,green_hub,leisure=park,-7.280684,112.79209,0.0
+N5,Taman BAAK-ITS,green_hub,leisure=park,-7.282953,112.794266,0.0
+N6,Taman Perkapalan,green_hub,leisure=park,-7.282458,112.795855,0.0
+N7,Perpustakaan PPNS,indoor_hub,amenity=library,-7.278916,112.794635,0.0
+N8,Taman Baca Masyarakat,indoor_hub,amenity=library,-7.288564,112.797694,0.0
+N9,Ria Supermarket,indoor_hub,shop=supermarket,-7.290982,112.800721,0.0
+N10,Sakinah Supermarket,indoor_hub,shop=supermarket,-7.290799,112.796251,0.0
+N11,Bundaran ITS,indoor_hub,highway=bus_stop,-7.279263,112.789613,0.0
+N12,Keputih Tegal Timur 1A,indoor_hub,highway=bus_stop,-7.291374,112.803847,0.0
+N13,Laguna,indoor_hub,highway=bus_stop,-7.275351,112.801327,0.0
+N14,Medical Center ITS,indoor_hub,highway=bus_stop,-7.290587,112.793221,0.0
+N15,Vita School A,indoor_hub,highway=bus_stop,-7.290431,112.789076,0.0
+C1,Candidate Pocket Park 1,candidate_park,candidate_very_hot,-7.289491,112.800146,120.0
+C2,Candidate Pocket Park 2,candidate_park,candidate_very_hot,-7.276997,112.800913,120.0
+C3,Candidate Pocket Park 3,candidate_park,candidate_very_hot,-7.286166,112.799293,120.0
